@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 副业项目精选 · Top Side Hustle & Indie Maker Repos</title>
+<style>
+  :root {
+    --bg: #0a0a0b;
+    --surface: #141416;
+    --border: #2a2a2e;
+    --text: #f4f4f5;
+    --muted: #a1a1aa;
+    --accent: #22d3ee;
+    --accent2: #a78bfa;
+    --star: #fbbf24;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+  header {
+    padding: 80px 0 40px;
+    border-bottom: 1px solid var(--border);
+    background: linear-gradient(180deg, #111113 0%, var(--bg) 100%);
+  }
+  h1 {
+    font-size: clamp(2.4rem, 5vw, 3.8rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+  .subtitle {
+    font-size: 1.15rem;
+    color: var(--muted);
+    max-width: 720px;
+    margin-bottom: 32px;
+  }
+  .meta {
+    display: flex; gap: 24px; flex-wrap: wrap;
+    font-size: 0.9rem; color: var(--muted);
+  }
+  .filters {
+    display: flex; gap: 10px; flex-wrap: wrap;
+    margin: 40px 0 24px;
+  }
+  .filter-btn {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 8px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.15s;
+  }
+  .filter-btn:hover, .filter-btn.active {
+    background: var(--accent);
+    color: #000;
+    border-color: var(--accent);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 20px;
+    padding-bottom: 80px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: #3f3f46;
+  }
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+    gap: 12px;
+  }
+  .repo-name {
+    font-size: 1.15rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .repo-name a { color: var(--text); text-decoration: none; }
+  .repo-name a:hover { color: var(--accent); }
+  .stars {
+    background: #1c1c1f;
+    color: var(--star);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+    display: flex; align-items: center; gap: 4px;
+  }
+  .stars::before { content: "★"; }
+  .desc {
+    color: var(--muted);
+    font-size: 0.95rem;
+    flex-grow: 1;
+    margin-bottom: 16px;
+  }
+  .tags {
+    display: flex; gap: 6px; flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .tag {
+    background: #1f1f23;
+    color: #c4c4c8;
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border-radius: 6px;
+  }
+  .card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+  }
+  .category-badge {
+    color: var(--accent2);
+    font-weight: 500;
+  }
+  .link-btn {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .link-btn:hover { text-decoration: underline; }
+  .note {
+    background: #1a1a1d;
+    border-left: 3px solid var(--accent);
+    padding: 16px 20px;
+    border-radius: 0 8px 8px 0;
+    margin: 40px 0;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 40px 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  @media (max-width: 640px) {
+    .grid { grid-template-columns: 1fr; }
+    header { padding: 48px 0 32px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>GitHub 副业项目精选</h1>
+    <p class="subtitle">按 Star 排序的独立开发、AI 副业、变现工具与 Indie Hacker 资源。数据来自公开 GitHub 搜索（2026-12-16）。纯「副业」高 Star 项目数量有限，高星标多为工具集与 Awesome List。</p>
+    <div class="meta">
+      <span>检索日期：2026-12-16</span>
+      <span>主要查询：side hustle / indie hacker / make money / monetization</span>
+      <span>排序依据：stargazers_count</span>
+    </div>
+  </header>
+
+  <div class="note">
+    说明：GitHub 上真正以「副业」命名且 Star > 1000 的仓库很少。本站聚焦于可直接借鉴的高价值项目：AI 副业合集、独立开发工具栈、变现基础设施、内容变现平台。分类按业务适配而非单纯 Star。
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">全部</button>
+    <button class="filter-btn" data-filter="ai">AI 副业合集</button>
+    <button class="filter-btn" data-filter="tools">Indie 工具栈</button>
+    <button class="filter-btn" data-filter="awesome">Awesome Lists</button>
+    <button class="filter-btn" data-filter="monetize">变现 & 计费</button>
+    <button class="filter-btn" data-filter="content">内容 & 创作者</button>
+    <button class="filter-btn" data-filter="cn">中文独立开发</button>
+  </div>
+
+  <div class="grid" id="grid">
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    数据截至 2026-12-16 · 仅展示公开仓库 · Star 数可能已变化 · 点击卡片直达 GitHub
+  </div>
+</footer>
+
+<script>
+const projects = [
+  { name: "bleedline/aimoneyhunter", stars: "18.4k", desc: "AI 副业赚钱大合集：技术赚钱、自媒体、图片、文案、音频、直播等思路与资源。目前已归档，但仍是中文 AI 副业最经典合集。", tags: ["AI", "副业", "合集"], cat: "ai", url: "https://github.com/bleedline/aimoneyhunter" },
+  { name: "XiaomingX/ai-money-maker-handbook", stars: "13.1k", desc: "AI 副业赚钱手册，与 aimoneyhunter 风格相近的持续更新版本，覆盖更多实操路径。", tags: ["AI", "手册", "副业"], cat: "ai", url: "https://github.com/XiaomingX/ai-money-maker-handbook" },
+  { name: "mezod/awesome-indie", stars: "12.1k", desc: "独立开发者赚钱资源合集：社区、newsletter、播客、案例、书籍、工具。长期维护的经典列表。", tags: ["Awesome", "Indie", "资源"], cat: "awesome", url: "https://github.com/mezod/awesome-indie" },
+  { name: "getlago/lago", stars: "11.0k", desc: "开源计费与变现平台：用量计量、定价、发票。适合 AI / SaaS 产品做订阅与按量收费。", tags: ["Billing", "SaaS", "变现"], cat: "monetize", url: "https://github.com/getlago/lago" },
+  { name: "weijunext/indie-hacker-tools", stars: "8.0k", desc: "独立开发者出海技术栈与工具收录，覆盖前端、后端、部署、支付、分析等全链路。", tags: ["工具", "出海", "技术栈"], cat: "tools", url: "https://github.com/weijunext/indie-hacker-tools" },
+  { name: "XiaomingX/indie-hacker-tools-plus", stars: "2.1k", desc: "为独立开发者准备的精选技术栈与工具，强调经过验证的热门方案。", tags: ["工具", "Indie"], cat: "tools", url: "https://github.com/XiaomingX/indie-hacker-tools-plus" },
+  { name: "XiaomingX/1000-chinese-independent-developer-plus", stars: "2.0k", desc: "中国独立开发者项目列表，分享大家都在做什么。", tags: ["中文", "独立开发"], cat: "cn", url: "https://github.com/XiaomingX/1000-chinese-independent-developer-plus" },
+  { name: "iAmCorey/awesome-indie-hacker-tools", stars: "1.5k", desc: "独立开发 / 出海开发相关技术栈及工具收录，持续更新。", tags: ["Awesome", "工具"], cat: "tools", url: "https://github.com/iAmCorey/awesome-indie-hacker-tools" },
+  { name: "JackonYang/money-maker-apps", stars: "1.4k", desc: "有赚钱能力的开源小程序与个人网站合集。", tags: ["小程序", "变现"], cat: "cn", url: "https://github.com/JackonYang/money-maker-apps" },
+  { name: "garylab/MakeMoneyWithAI", stars: "1.3k", desc: "可直接用于生成收入的开源 AI 项目列表。", tags: ["AI", "开源"], cat: "ai", url: "https://github.com/garylab/MakeMoneyWithAI" },
+  { name: "adrianhajdin/ai_saas_app", stars: "1.4k", desc: "真实可运行的 AI SaaS 教程项目（Next.js + Clerk + Stripe + Cloudinary），可直接改造成副业产品。", tags: ["Boilerplate", "SaaS", "教程"], cat: "tools", url: "https://github.com/adrianhajdin/ai_saas_app" },
+  { name: "Pintree-io/pintree", stars: "2.6k", desc: "把浏览器书签快速变成目录网站并开始变现。", tags: ["目录", "变现"], cat: "monetize", url: "https://github.com/Pintree-io/pintree" },
+  { name: "mayeaux/nodetube", stars: "2.4k", desc: "开源自托管 YouTube 替代，支持上传、直播与内置变现。", tags: ["视频", "自托管"], cat: "content", url: "https://github.com/mayeaux/nodetube" },
+  { name: "WWBN/AVideo", stars: "2.1k", desc: "自托管视频平台，支持 VOD、直播与变现插件。", tags: ["视频", "变现"], cat: "content", url: "https://github.com/WWBN/AVideo" },
+  { name: "saasify-sh/saasify", stars: "1.2k", desc: "最简单的方式把 API 变现（已归档，但仍有参考价值）。", tags: ["API", "变现"], cat: "monetize", url: "https://github.com/saasify-sh/saasify" },
+  { name: "PayDevs/awesome-oss-monetization", stars: "931", desc: "开源软件变现方法精选列表。", tags: ["OSS", "变现"], cat: "awesome", url: "https://github.com/PayDevs/awesome-oss-monetization" },
+  { name: "Anil-matcha/awesome-generative-ai-apps", stars: "899", desc: "50+ 可克隆、部署并变现的生成式 AI 应用模板。", tags: ["AI Apps", "模板"], cat: "ai", url: "https://github.com/Anil-matcha/awesome-generative-ai-apps" },
+  { name: "hardhackerlabs/book", stars: "1.4k", desc: "《硬地骇客》——两个月 $12k ARR 实践之路，Podwise 产品历程实录。", tags: ["案例", "Indie"], cat: "cn", url: "https://github.com/hardhackerlabs/book" },
+  { name: "johackim/awesome-indiehackers", stars: "678", desc: "Indie Hackers 资源与人物列表。", tags: ["Awesome", "人物"], cat: "awesome", url: "https://github.com/johackim/awesome-indiehackers" },
+  { name: "BuilderPulse/BuilderPulse", stars: "1.6k", desc: "给独立开发者的 AI 每日情报简报。", tags: ["AI", "情报"], cat: "tools", url: "https://github.com/BuilderPulse/BuilderPulse" },
+  { name: "TubeLabHQ/youtube-research-skills", stars: "1.5k", desc: "面向 YouTube 创作者的 AI Agent 技能：选题、竞品、标题、缩略图、变现缺口分析。", tags: ["YouTube", "Agent"], cat: "content", url: "https://github.com/TubeLabHQ/youtube-research-skills" },
+  { name: "paywallpro/paywall-gallery", stars: "970", desc: "iOS 订阅付费墙与 Onboarding 画廊，含截图、定价模式与变现信号。", tags: ["Paywall", "iOS"], cat: "monetize", url: "https://github.com/paywallpro/paywall-gallery" },
+  { name: "chen103226/awesome-one-person-company", stars: "360", desc: "一人公司 / 独立创业者高信号清单：真实产品、真实收入、真实复盘。", tags: ["一人公司", "案例"], cat: "cn", url: "https://github.com/chen103226/awesome-one-person-company" },
+  { name: "ljinkai/weekly", stars: "3.9k", desc: "独立开发产品变现周刊，每周五更新真实收入案例。", tags: ["周刊", "案例"], cat: "cn", url: "https://github.com/ljinkai/weekly" }
+];
+
+function render(filter = "all") {
+  const grid = document.getElementById("grid");
+  grid.innerHTML = "";
+  const filtered = filter === "all" ? projects : projects.filter(p => p.cat === filter);
+  filtered.sort((a, b) => parseFloat(b.stars) - parseFloat(a.stars));
+  filtered.forEach(p => {
+    const card = document.createElement("div");
+    card.className = "card";
+    card.innerHTML = `
+      <div class="card-header">
+        <div class="repo-name"><a href="${p.url}" target="_blank">${p.name}</a></div>
+        <div class="stars">${p.stars}</div>
+      </div>
+      <div class="desc">${p.desc}</div>
+      <div class="tags">${p.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div>
+      <div class="card-footer">
+        <span class="category-badge">${getCatLabel(p.cat)}</span>
+        <a class="link-btn" href="${p.url}" target="_blank">查看仓库 →</a>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function getCatLabel(cat) {
+  const map = { ai: "AI 副业", tools: "工具栈", awesome: "Awesome", monetize: "变现", content: "内容", cn: "中文" };
+  return map[cat] || cat;
+}
+
+document.querySelectorAll(".filter-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    render(btn.dataset.filter);
+  });
+});
+
+render();
+</script>
+</body>
+</html>
